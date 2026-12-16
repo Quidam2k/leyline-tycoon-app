@@ -46,6 +46,31 @@
         height: 69px;
         margin-bottom: 18px;
       }
+      /* Indeterminate bar (#8147): transform-only animation runs on the compositor,
+         so it keeps moving while the main thread is busy evaluating the bundle or
+         running the catch-up sim — the veil never looks frozen. */
+      #boot-veil-bar {
+        position: relative;
+        width: 140px;
+        height: 3px;
+        margin-top: 14px;
+        overflow: hidden;
+        border-radius: 2px;
+        background: rgba(201, 179, 126, 0.18);
+      }
+      #boot-veil-bar::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        width: 45%;
+        border-radius: 2px;
+        background: #c9b37e;
+        animation: boot-veil-slide 1.2s ease-in-out infinite;
+      }
+      @keyframes boot-veil-slide {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(320%); }
+      }
       #boot-veil-build {
         display: block;
         margin-top: 10px;
@@ -54,12 +79,12 @@
         opacity: 0.5;
       }
     </style>
-    <script type="module" crossorigin src="/leyline-tycoon-app/assets/index-ZloaSoz0.js"></script>
+    <script type="module" crossorigin src="/leyline-tycoon-app/assets/index-CSqZcqW5.js"></script>
     <link rel="modulepreload" crossorigin href="/leyline-tycoon-app/assets/location-Cc3hzh7J.js">
     <link rel="stylesheet" crossorigin href="/leyline-tycoon-app/assets/index-DqijBswF.css">
   <link rel="manifest" href="/leyline-tycoon-app/manifest.webmanifest"></head>
   <body>
-    <div id="boot-veil"><img id="boot-veil-logo" src="/leyline-tycoon-app/favicon.svg" alt="" width="72" height="69" /><span id="boot-veil-text">Finding you…</span><span id="boot-veil-build"></span></div>
+    <div id="boot-veil"><img id="boot-veil-logo" src="/leyline-tycoon-app/favicon.svg" alt="" width="72" height="69" /><span id="boot-veil-text">Loading…</span><div id="boot-veil-bar"></div><span id="boot-veil-build"></span></div>
     <div id="app"></div>
   </body>
 </html>

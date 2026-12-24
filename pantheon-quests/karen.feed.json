@@ -114,5 +114,18 @@
       "mana": "blue",
       "mult": 1.2
     }
+  },
+  {
+    "id": "karen-into-the-wind",
+    "title": "Into the Wind",
+    "flavor": "The wind puts a hand on your chest and you keep the pedals turning. No windshield, no argument. Put a foot down when you want to; you already did the work.",
+    "tags": ["cycling", "weather", "movement", "discipline"],
+    "rarity": "uncommon",
+    "predicate": "(sv) => sv.self?.outingWheelsM >= 4000 && sv.weather?.windKph >= 15 && sv.weather?.windKph <= 28 && sv.sun?.altitudeDeg > 0 && sv.weather?.tempC >= 4 && sv.weather?.weatherCode <= 3 && sv.weather?.precipMm === 0 && sv.weather?.snowing === false && sv.weather?.snowDepthCm === 0 && sv.weather?.severeAlert === null",
+    "payload": {
+      "kind": "production",
+      "mana": "red",
+      "mult": 1.15
+    }
   }
 ]

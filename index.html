@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>(()=>{try{const e=localStorage.getItem("leyline-save-v1"),r=e&&/"savedAt":(\d+)/.exec(e);if(e&&r&&Date.now()-Number(r[1])>=36e5&&!/[?&]catchup=main\b/.test(location.search)){const t=new Worker("/leyline-tycoon-app/assets/catch-up.worker-wC-l2CVa.js",{type:"module"}),o={worker:t,raw:e},n=a=>{o.done??(o.done=a),o.onDone?.()};t.onmessage=a=>n(a.data),t.onerror=t.onmessageerror=()=>n({ok:!1}),t.postMessage({raw:e,test:localStorage.getItem("leyline-catchup-test")??void 0}),window.__earlyCatchUp=o}}catch{}})();
+</script>
+
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/leyline-tycoon-app/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -79,12 +82,12 @@
         opacity: 0.5;
       }
     </style>
-    <script type="module" crossorigin src="/leyline-tycoon-app/assets/index-DBHyxSNw.js"></script>
-    <link rel="modulepreload" crossorigin href="/leyline-tycoon-app/assets/location-qnWC-rS7.js">
-    <link rel="stylesheet" crossorigin href="/leyline-tycoon-app/assets/index-eh59aaRn.css">
+    <script type="module" crossorigin src="/leyline-tycoon-app/assets/index-BPO9L-xe.js"></script>
+    <link rel="modulepreload" crossorigin href="/leyline-tycoon-app/assets/location-7iveFPiv.js">
+    <link rel="stylesheet" crossorigin href="/leyline-tycoon-app/assets/index-J2UcErbl.css">
   <link rel="manifest" href="/leyline-tycoon-app/manifest.webmanifest"></head>
   <body>
     <div id="boot-veil"><img id="boot-veil-logo" src="/leyline-tycoon-app/favicon.svg" alt="" width="72" height="69" /><span id="boot-veil-text">Loading…</span><div id="boot-veil-bar"></div><span id="boot-veil-build"></span></div>
-    <div id="app"></div>
+    <div id="app"></div>
   </body>
 </html>

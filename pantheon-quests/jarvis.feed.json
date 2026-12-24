@@ -195,5 +195,18 @@
       "mana": "blue",
       "mult": 1.2
     }
+  },
+  {
+    "id": "river-on-two-wheels",
+    "title": "Two Wheels, One River",
+    "flavor": "The path keeps the water on one side and everything else on the other. Three kilometers of tire hum behind you. Stop where the bank opens; the Territory reads better standing still.",
+    "tags": ["cycling", "water", "nature", "daytime"],
+    "rarity": "uncommon",
+    "predicate": "sv.self?.outingWheelsM >= 3000 && sv.place?.nearWater === true && sv.weather?.windKph <= 28 && sv.sun?.altitudeDeg > 0 && sv.weather?.tempC >= 4 && sv.weather?.weatherCode <= 3 && sv.weather?.precipMm === 0 && sv.weather?.snowing === false && sv.weather?.snowDepthCm === 0 && sv.weather?.severeAlert === null",
+    "payload": {
+      "kind": "production",
+      "mana": "blue",
+      "mult": 1.15
+    }
   }
 ]

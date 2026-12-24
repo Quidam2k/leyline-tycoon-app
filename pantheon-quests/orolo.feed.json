@@ -65,5 +65,18 @@
       "mana": "yellow",
       "mult": 1.35
     }
+  },
+  {
+    "id": "orolo-long-shadow",
+    "title": "The Long Shadow Rides Too",
+    "flavor": "Low sun, and beside you a shadow on thin wheels, longer than the road is wide. It leans when you lean. When you stop to look at it, it stops to look at you.",
+    "tags": ["cycling", "light", "golden-hour", "quiet"],
+    "rarity": "uncommon",
+    "predicate": "sv.self?.outingWheelsM >= 3000 && sv.sun?.goldenHour === true && sv.weather?.cloudCover < 70 && sv.weather?.windKph <= 28 && sv.sun?.altitudeDeg > 0 && sv.weather?.tempC >= 4 && sv.weather?.weatherCode <= 3 && sv.weather?.precipMm === 0 && sv.weather?.snowing === false && sv.weather?.snowDepthCm === 0 && sv.weather?.severeAlert === null",
+    "payload": {
+      "kind": "production",
+      "mana": "yellow",
+      "mult": 1.12
+    }
   }
 ]
